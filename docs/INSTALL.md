@@ -1,6 +1,6 @@
 # How to clone or download LogLens and use it
 
-These instructions cover how to download and use LogLens. If you already have `git` installed, cloning the repository is recommended so you can easily `git pull` for any future updates. If you do not have `git` or prefer not to use it, then follow the instructions below to download and extract the ZIP file instead.
+These instructions cover how to clone or download and use LogLens. If you already have `git` installed, cloning the repository is recommended so you can easily `git pull` for any future updates. If you do not have `git` or prefer not to use it, then follow the instructions below to download and extract the ZIP file instead.
 
 Note: All commands in this guide are intended to be run in `bash`.
 
