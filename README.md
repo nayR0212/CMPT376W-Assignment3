@@ -6,7 +6,10 @@ LogLens is a simple, local command-line Python script for counting records by lo
  - Python 3.10 or later
  - CSV files with the exact column headers `timestamp`, `level` and `message`
 
-## Downloading
+## Cloning or downloading
+There are two methods to get LogLens: cloning or downloading. Choose whichever method you prefer.
+
+Cloning:
 
 First, get the project files from GitHub with 
 
@@ -18,6 +21,14 @@ Navigate into the repository root with
 
 ```bash
 cd CMPT376W-Assignment3
+```
+
+Downloading:
+
+Click the green `<> Code` button on the top right corner of the repository page and select `Download ZIP`, then extract the ZIP file. Open your terminal (`bash`) and navigate to the extracted folder containing the LogLens files with
+
+```bash
+cd <your-path-to-extracted-folder>
 ```
 
 Refer to [INSTALL.md](docs/INSTALL.md) for more detailed installation instructions
