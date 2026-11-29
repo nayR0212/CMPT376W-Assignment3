@@ -1,6 +1,8 @@
-# How to clone LogLens and use it
+# How to clone or download LogLens and use it
 
-These are the instructions on how to clone and use LogLens.
+These instructions cover how to download and use LogLens. If you already have `git` installed, cloning the repository is recommended so you can easily `git pull` for any future updates. If you do not have `git` or prefer not to use it, then follow the instructions below to download and extract the ZIP file instead.
+
+Note: All commands in this guide are intended to be run in `bash`.
 
 ## Things you need
 
@@ -8,18 +10,28 @@ These are the instructions on how to clone and use LogLens.
 
 * A CSV log file with column headers named exactly `timestamp`, `level`, and `message`.
 
-## Getting the program
+## Cloning the program
 
-Clone the LogLens repository to get the required project files with 
+Clone the LogLens repository to get the required project files with: 
 
 ```bash
 git clone https://github.com/nayR0212/CMPT376W-Assignment3.git
 ```
 
-Ensure you are in the repository root with
+Ensure you are in the repository root with:
 
 ```bash
 cd CMPT376W-Assignment3
+```
+
+## Downloading the ZIP
+
+1. Click the green `<> Code` button on the top right corner of the repository page and select `Download ZIP`.
+2. Open your downloads folder, right click the ZIP file, and extract it.
+3. Open your terminal (`bash`) and navigate to the extracted folder containing the LogLens files:
+
+```bash
+cd <your-path-to-extracted-folder>
 ```
 
 ## Important information before using LogLens
@@ -32,7 +44,7 @@ cd CMPT376W-Assignment3
 
 ## Running LogLens
 
-To run the sample, ensure you are in the repository root and enter:
+To run the sample, ensure you are in the main LogLens folder where `loglens.py` is located and enter:
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
@@ -71,7 +83,7 @@ python loglens.py --file /Users/alex/Desktop/system-log.csv --level ERROR
 ## Problems and fixes
 
 Some common problems and their fixes:
-* "File not found" or "Cannot read file" error: ensure you are in the repository root and the path to your CSV is correct.
-* An error about the CSV itself: please ensure the column headers match required input format.
+* "File not found" or "Cannot read file" error: ensure you are in the same folder as where `loglens.py` is located and the path to your CSV file is correct.
+* An error about the CSV file itself: please ensure the column headers match required input format.
 
 If you still run into errors, please contact the developers or open a GitHub issue and provide a description of the problem and a sanitized, minimal example. Do not upload private or sensitive log data publicly.
