@@ -31,15 +31,10 @@ Click the green `<> Code` button on the top right corner of the repository page 
 cd <your-path-to-extracted-folder>
 ```
 
-Refer to [INSTALL.md](docs/INSTALL.md) for more detailed installation instructions
-
-## Input format
-
-The input must be a CSV file with the exact column headers `timestamp`, `level` and `message`. 
-
-An example log file can be found at [data/sample_logs.csv](data/sample_logs.csv)
+Refer to [INSTALL.md](docs/INSTALL.md) for more detailed installation instructions 
 
 ## Running the program
+An example log file can be found at [data/sample_logs.csv](data/sample_logs.csv)
 
 Run the program with 
 
