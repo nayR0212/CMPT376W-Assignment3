@@ -10,7 +10,7 @@ Note: All commands in this guide are intended to be run in `bash`.
 
 * A CSV log file with column headers named exactly `timestamp`, `level`, and `message`.
 
-## Cloning the program
+## Cloning the repository
 
 Clone the LogLens repository to get the required project files with: 
 
