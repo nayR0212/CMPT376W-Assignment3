@@ -4,7 +4,7 @@ These instructions cover how to clone or download and use LogLens. If you alread
 
 Note: All commands in this guide are intended to be run in `bash`.
 
-## Things you need
+## Requirements
 
 * Python 3.10 or later
 
